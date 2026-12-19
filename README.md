@@ -1,49 +1,58 @@
 <div align="center">
 
-# 🧠 Quiz Time!
+# 🧠 Quiz Time — Interactive Quiz App
 
-An interactive multiple-choice quiz built with **HTML, CSS, and vanilla JavaScript**. Answer questions, track your score, and see your results at the end.
+Test your knowledge with a browser-based multiple-choice quiz. Answer questions, follow your progress, and see your score when you finish.
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
 
+---
+
 ## ✨ Features
 
+- Multiple-choice general-knowledge questions
 - Start and restart the quiz
-- Multiple-choice general knowledge questions
-- Instant visual feedback for correct and incorrect answers
+- Immediate feedback for correct and incorrect answers
 - Live score and question counter
 - Progress bar
-- Final score and encouraging result message
+- Final score with a result message
 
-## 🧰 Technologies
+## 🖥️ Preview
 
-- HTML5 for structure
-- CSS3 for styling
-- JavaScript for quiz logic, state, and DOM updates
+Run the project locally to explore the quiz interface and interactions.
 
-## 🚀 Run Locally
+## 🧰 Tech Stack
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/shaimaabdulkadi/Quiz-Question.com.git
-   ```
-2. Open the project folder.
-3. Open `index.html` in your browser.
+- **HTML5** — structure
+- **CSS3** — layout and styling
+- **Vanilla JavaScript** — question flow, scoring, and DOM updates
 
-## 📁 Main Files
+## 🚀 Getting Started
 
-- `index.html` — quiz screens and layout
-- `style.css` — visual design
-- `script.js` — questions, scoring, navigation, and results
+```bash
+git clone https://github.com/shaimaabdulkadi/Quiz-Question.com.git
+```
 
-## 🌱 Learning Outcomes
+Open the repository folder and launch `index.html` in your browser.
 
-This project helped me practise JavaScript arrays and objects, event listeners, functions, conditional logic, and updating the DOM dynamically.
+## 📂 Main Files
+
+| File | Description |
+|---|---|
+| `index.html` | Quiz layout and page structure |
+| `style.css` | Visual styling |
+| `script.js` | Questions, answer handling, scoring, and results |
+
+## 📚 What I Practised
+
+JavaScript arrays and objects, functions, conditional logic, event listeners, state updates, and DOM manipulation.
 
 ## 👩‍💻 Author
 
 **Shaima Abdulkadir Jama** · [GitHub](https://github.com/shaimaabdulkadi)
+
+[⬆ Back to top](#-quiz-time--interactive-quiz-app)
